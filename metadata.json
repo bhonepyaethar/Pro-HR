@@ -1,0 +1,6 @@
+{
+  "name": "Pro HR",
+  "description": "A modern, secure HR management platform for SMBs featuring role-based access control, employee directory, and leave management.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
